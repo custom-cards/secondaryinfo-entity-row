@@ -1,3 +1,5 @@
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=secondaryinfo-entity-row&category=plugin)
+
 secondaryinfo-entity-row
 ========================
 Custom entity row for [Home Assistant](https://home-assistant.io), providing additional types of data to be displayed in the secondary info sections of the Lovelace Entities card.
@@ -5,6 +7,8 @@ Custom entity row for [Home Assistant](https://home-assistant.io), providing add
 ## Prerequisites
 - Home Assistant >= 0.88 (last tested against 2021.4.4) 
 - Thomas Lovén’s [card-tools.js](https://github.com/thomasloven/lovelace-card-tools) >= 2.0 (tested against 11)
+
+<!-- ha-marketplace:exclude-start -->
 
 ## Installation Instructions
 This card is available as a plugin in the default community store of [HACS](https://hacs.xyz)
@@ -22,6 +26,8 @@ resources:
   url: /hacsfiles/secondaryinfo-entity-row.js
   type: module
 ```
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Options
 The standard [Lovelace configuration for entities](https://www.home-assistant.io/lovelace/entities/) remains valid, with the exception of `secondary_info`.
